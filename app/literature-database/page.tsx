@@ -10,41 +10,41 @@ import { motion } from "framer-motion";
    ===================================================================== */
 
 /* Nombre total d'articles éligibles (utilisé en haut de page et dans la méthodologie) */
-const TOTAL_ARTICLES = "470";
+const TOTAL_ARTICLES = "476";
 
 const STATS = [
   { number: TOTAL_ARTICLES, label: "Eligible articles" },
   { number: "4,000+", label: "Patients described" },
-  { number: "1,920+", label: "Individual-level data" },
+  { number: "1,930+", label: "Individual-level data" },
   { number: "40+", label: "Countries represented" },
 ];
 
 const PROSPERO = { id: "CRD420261395810", url: "https://www.crd.york.ac.uk/prospero/" };
 
 const SEARCH_FACTS = [
-  { label: "Search date", value: "Updated November 06, 2026" },
+  { label: "Search date", value: "Updated December 29, 2026" },
   { label: "Selection process", value: "Multi-step screening by two independent experts" },
   { label: "Study types", value: "Case reports, case series, reviews, pathophysiology studies, guidelines" },
 ];
 
 const ARTICLE_TYPES = [
-  { n: "187", l: "Case reports" },
-  { n: "152", l: "Case series" },
-  { n: "63", l: "Reviews" },
+  { n: "190", l: "Case reports" },
+  { n: "154", l: "Case series" },
+  { n: "64", l: "Reviews" },
   { n: "30", l: "Pathophysiology studies" },
 ];
 
 const SCOPE = [
   "More than 4,000 patients described across all studies",
-  "More than 1,920 patients with individual-level data available",
+  "More than 1,930 patients with individual-level data available",
   "Both pediatric and adult populations",
   "Multi-country representation across 40+ countries",
 ];
 
 const TOP_COUNTRIES = [
-  { country: "United States", count: "125 articles" },
-  { country: "Japan", count: "51 articles" },
-  { country: "China", count: "40 articles" },
+  { country: "United States", count: "126 articles" },
+  { country: "Japan", count: "52 articles" },
+  { country: "China", count: "41 articles" },
 ];
 
 /* ================= STYLE (thème du site) ================= */

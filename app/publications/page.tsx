@@ -616,6 +616,8 @@ const REFS: Ref[] = [
   { c: "series", a: "Liu et al.", t: "Efficacy and safety of tocilizumab in the chronic phase of febrile infection-related epilepsy syndrome: a retrospective cohort study.", y: 2026, u: "https://pubmed.ncbi.nlm.nih.gov/42696242/", l: "PMID 42696242" },
   { c: "series", a: "Shivarthi et al.", t: "Initial experience of bortezomib in cryptogenic new-onset refractory status epilepticus: a case series.", y: 2026, u: "https://pubmed.ncbi.nlm.nih.gov/42843215/", l: "PMID 42843215" },
   { c: "series", a: "Shide-Moriguchi et al.", t: "Probable sudden unexpected death in epilepsy in chronic febrile infection-related epilepsy syndrome survivors: Silent threat after the storm.", y: 2026, u: "https://pubmed.ncbi.nlm.nih.gov/42836786/", l: "PMID 42836786" },
+  { c: "series", a: "Haanpaa et al.", t: "Cytokine profiling and NLRP3 inflammasome function in post-acute phase of febrile infection-related epilepsy syndrome.", y: 2026, u: "https://pubmed.ncbi.nlm.nih.gov/43210992/", l: "PMID 43210992" },
+  { c: "series", a: "Kj et al.", t: "New-Onset Refractory Status Epilepticus as an Early Manifestation of Autoimmune Encephalitis: A Case Series and Outcomes Following Immunotherapy in the Intensive Care Unit.", y: 2026, u: "https://pubmed.ncbi.nlm.nih.gov/43237053/", l: "PMID 43237053" },
   { c: "report", a: "Okanishi et al.", t: "Refractory epilepsy accompanying acute encephalitis with multifocal cortical lesions: possible autoimmune etiology.", y: 2007, u: "https://pubmed.ncbi.nlm.nih.gov/17442514/", l: "PMID 17442514" },
   { c: "report", a: "Boyd et al.", t: "New‑onset refractory status epilepticus with restricted DWI and neuronophagia in the pulvinar.", y: 2010, u: "https://pubmed.ncbi.nlm.nih.gov/20308685/", l: "PMID 20308685" },
   { c: "report", a: "Milh et al.", t: "New‑onset refractory convulsive status epilepticus associated with serum neuropil auto‑antibodies in a school‑aged child.", y: 2011, u: "https://pubmed.ncbi.nlm.nih.gov/21075572/", l: "PMID 21075572" },
@@ -803,6 +805,9 @@ const REFS: Ref[] = [
   { c: "report", a: "Yang et al.", t: "Febrile infection-related epilepsy syndrome with claustrum sign following a human rhinovirus-positive respiratory illness in an adult: a case report.", y: 2026, u: "https://pubmed.ncbi.nlm.nih.gov/42824462/", l: "PMID 42824462" },
   { c: "report", a: "Gonzalez et al.", t: "Successful Use of Tocilizumab in a 2-Year-Old Girl With Probable C-NORSE/FIRES: A Case Report.", y: 2026, u: "https://onlinelibrary.wiley.com/doi/10.1111/cen3.70054", l: "doi.org/10.1111/cen3.70054" },
   { c: "report", a: "Kumar Tirlangi et al.", t: "New-onset refractory status epilepticus with a hyperferritinemic hyperinflammatory phenotype in Kyasanur Forest Disease.", y: 2026, u: "https://pubmed.ncbi.nlm.nih.gov/42847124/", l: "PMID 42847124" },
+  { c: "report", a: "Jain et al.", t: "Claustrum sign and hippocampal abnormalities in pediatric febrile infection-related epilepsy syndrome: A case report.", y: 2026, u: "https://pubmed.ncbi.nlm.nih.gov/43105685/", l: "PMID 43105685" },
+  { c: "report", a: "Teng et al.", t: "A FIRES phenotype associated with a DNM1 variant and exceptional recovery.", y: 2026, u: "https://pubmed.ncbi.nlm.nih.gov/43117021/", l: "PMID 43117021" },
+  { c: "report", a: "Irie et al.", t: "Ketamine-induced cholangiopathy in a child with febrile infection-related epilepsy syndrome.", y: 2026, u: "https://pubmed.ncbi.nlm.nih.gov/42997969/", l: "PMID 42997969" },
   { c: "other", a: "Van Baalen et al.", t: "FIRES: febrile infection responsive epileptic (FIRE) encephalopathies of school age.", y: 2009, u: "https://pubmed.ncbi.nlm.nih.gov/18573629/", l: "PMID 18573629" },
   { c: "other", a: "Sakuma et al.", t: "Acute encephalitis with refractory, repetitive partial seizures.", y: 2009, u: "https://pubmed.ncbi.nlm.nih.gov/19327924/", l: "PMID 19327924" },
   { c: "other", a: "Rathakrishnan et al.", t: "New onset refractory status epilepticus (NORSE).", y: 2009, u: "https://pubmed.ncbi.nlm.nih.gov/19356770/", l: "PMID 19356770" },
@@ -934,6 +939,7 @@ const REFS: Ref[] = [
   { c: "other", a: "Eyre et al.", t: "Infection-triggered encephalopathy syndromes: a meta-analysis of clinical characteristics and outcomes in 1946 cases.", y: 2026, u: "https://pubmed.ncbi.nlm.nih.gov/42699010/", l: "PMID 42699010" },
   { c: "other", a: "Foong et al.", t: "Intrathecal dexamethasone in FIRES.", y: 2026, u: "https://pubmed.ncbi.nlm.nih.gov/42801909/", l: "PMID 42801909" },
   { c: "other", a: "Hanin et al.", t: "Longitudinal serum and CSF cytokine dynamics in NORSE: Associations with immunotherapy exposure.", y: 2026, u: "https://pubmed.ncbi.nlm.nih.gov/42984304/", l: "PMID 42984304" },
+  { c: "other", a: "Chen et al.", t: "Interleukin-6 receptor blockade with tocilizumab and long-term neurological outcomes in pediatric febrile infection-related epilepsy syndrome: a systematic review and meta-analysis.", y: 2026, u: "https://pubmed.ncbi.nlm.nih.gov/43094767/", l: "PMID 43094767" },
 ];
 
 /* Index de recherche (calculé une seule fois) */
